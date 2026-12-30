@@ -13,7 +13,7 @@ class_name Grabbable
 ## Should be monitorable and in no collision layers other than layer 2.
 @export var hitbox: CollisionObject3D
 ## The maximum distance this can be grabbed from, calculated from the grabber's
-## origin (the player's hand or camera) to the point on the hitbox surface where 
+## origin (the player's hand or camera) to the point on the hitbox surface where
 ## the raycast collided. If negative, there is no maximum distance.
 @export var max_grab_distance: float = -1.0
 ## If this is not null, when grabbed, the grabbable will snap to the player's hand.

@@ -11,7 +11,7 @@ class_name InteractableTrigger
 ## Should be monitorable and in no collision layers other than layer 3.
 @export var hitbox: CollisionObject3D
 ## The maximum distance this can be clicked from, calculated from the player's
-## origin (the player's hand or camera) to the point on the hitbox surface where 
+## origin (the player's hand or camera) to the point on the hitbox surface where
 ## the raycast collided. If negative, there is no maximum distance.
 @export var max_click_distance: float = -1.0
 ## The mesh that gets highlighted when the hitbox is hovered over.
@@ -19,12 +19,12 @@ class_name InteractableTrigger
 ## in the shape of the hitbox. If this is not set it may be hard for players
 ## to realize this object is clickable.
 @export var highlight_target: MeshInstance3D
-## If true, will trigger for every player in the instance, otherwise will only 
+## If true, will trigger for every player in the instance, otherwise will only
 ## trigger for the player that clicked it.
-@export var networked:bool = true
+@export var networked: bool = true
 ## If true, will trigger when the player starts and stops clicking on it, otherwise
 ## will only trigger when the player starts.
-@export var holdable:bool = false
+@export var holdable: bool = false
 
 
 func get_uploader_warnings() -> Array[BaseRoot.Warning]:
@@ -92,8 +92,10 @@ func get_trigger_info() -> Dictionary[String, Variant]:
 
 	return values
 
+
 func get_trigger_name() -> String:
 	return "InteractableTrigger_%s" % name
+
 
 func get_trigger_version_string() -> String:
 	return "1"

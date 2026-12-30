@@ -27,7 +27,7 @@ func get_uploader_warnings() -> Array[BaseRoot.Warning]:
 
 
 func prep_for_upload() -> bool:
-	var parent:Node = get_parent()
+	var parent: Node = get_parent()
 	parent.remove_child(self)
 	parent.set_meta(
 		"RigidBodyNetworkerMarker_%s" % name,

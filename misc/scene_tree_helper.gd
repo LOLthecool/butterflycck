@@ -3,8 +3,8 @@ class_name EditorSceneTreeHelper
 
 
 class NodeStackItem:
-	var node:Node
-	var children: Array[Node] 
+	var node: Node
+	var children: Array[Node]
 
 
 	func get_next_child() -> NodeStackItem:
