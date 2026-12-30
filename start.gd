@@ -4,7 +4,7 @@ extends EditorPlugin
 const MAINPANEL = preload("res://addons/butterflycck/uploader/uploader.tscn")
 const GIZMO_FOLDER: String = "res://addons/butterflycck/toolkit/gizmos/"
 
-var main_panel_dock:EditorDock = EditorDock.new()
+var main_panel_dock: EditorDock = EditorDock.new()
 
 
 func _ready() -> void:
@@ -12,13 +12,13 @@ func _ready() -> void:
 
 	# setup uplaod panel
 	main_panel_dock.add_child(MAINPANEL.instantiate())
-	
+
 	main_panel_dock.available_layouts = EditorDock.DOCK_LAYOUT_ALL
 	main_panel_dock.default_slot = EditorDock.DOCK_SLOT_MAIN_SCREEN
 	main_panel_dock.allow_switch_screen = true
 	main_panel_dock.icon_name = "Node"
 	main_panel_dock.name = "CCK Uploader"
-	
+
 	add_dock(main_panel_dock)
 	_make_visible(false)
 

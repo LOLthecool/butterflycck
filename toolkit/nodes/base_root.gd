@@ -29,7 +29,7 @@ var blacklisted_types: Array = [
 ## object's existing name is shown in the upload menu instead.
 @export var object_name: String
 ## The UUID of the object, as text. A valid UUID entered here will not be applied
-## automatically, you must also click the assign button. If this is empty or contains 
+## automatically, you must also click the assign button. If this is empty or contains
 ## invalid text, pressing the [b]assign UUID[/b] button will generate a new random uuid.
 @export var _uuid: String
 

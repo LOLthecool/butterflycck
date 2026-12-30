@@ -20,7 +20,7 @@ class_name TransitionAction
 ## in the state machine.
 @export_enum("None") var source_node: String = "None"
 ## If true, teleports directly to [member target_node], otherwise follows a
-## path of transitions to the target (as if you called travel()). Will always teleport 
+## path of transitions to the target (as if you called travel()). Will always teleport
 ## if no path to the target exists.
 @export var teleport: bool = false
 

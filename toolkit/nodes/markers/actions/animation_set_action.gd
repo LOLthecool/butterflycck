@@ -2,7 +2,7 @@
 extends CCKAction
 ## When triggered, changes the animation of the target [AnimationPlayer].
 ## [br]
-## for more complex behavior you should use an [AnimationTree] and 
+## for more complex behavior you should use an [AnimationTree] and
 ## control it with [ParameterAction] and [TransitionAction].
 class_name AnimationSetAction
 

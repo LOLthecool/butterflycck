@@ -3,7 +3,7 @@
 extends CCKMarker
 ## Base class for all action nodes.
 ## [br]
-## An action node modifies the scene or activates a behavior 
+## An action node modifies the scene or activates a behavior
 ## when it receives an event from a [CCKTrigger].
 ## For more info see the wiki at [url]https://github.com/Butterfly-VR/butterflycck/wiki[/url]
 class_name CCKAction
